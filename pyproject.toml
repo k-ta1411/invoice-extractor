@@ -1,0 +1,9 @@
+[project]
+name = "invoice-extractor"
+version = "0.1.0"
+description = "請求書 PDF から項目を抜き出して Excel に出力するツール（ローカル LLM / Claude / OpenAI 対応、精度評価つき）"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
